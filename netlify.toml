@@ -1,0 +1,11 @@
+# The web app (Vite + React + TypeScript) lives in avex-supabase-main/web.
+# The rest of the repo (Supabase migrations, import scripts, SQL tests) is not part of the site build.
+[build]
+  base = "avex-supabase-main/web"
+  # Install exact dependencies from package-lock.json first, so tsc and vite are always available.
+  command = "npm ci --no-audit --no-fund && npm run build"
+  # Relative to the base directory.
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
