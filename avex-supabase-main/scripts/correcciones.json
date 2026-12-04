@@ -1,0 +1,19 @@
+{
+  "_ayuda": "Correcciones que se aplican al importar la planilla. Números de OT con 2 dígitos de cliente (CC-AA-NNN).",
+  "renombrar_ot": {
+    "01-29-035": "01-26-035"
+  },
+  "matricula_ot": {
+    "01-26-040": "LV-RED"
+  },
+  "nombres_clientes": {
+    "1": "DIGITAL"
+  },
+  "_cliente_aeronave_ayuda": "Aeronaves cuyo cliente no es el del número de OT. Ejemplo: \"LV-BGR\": {\"codigo\": 2, \"nombre\": \"NOMBRE\"}",
+  "cliente_aeronave": {
+    "LV-BGR": {
+      "codigo": 2,
+      "nombre": "DANGUS"
+    }
+  }
+}
